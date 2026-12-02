@@ -1,72 +1,142 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> <3 </title>
+<title> hmmm </title>
 
 <style>
     body {
         margin: 0;
-        overflow: hidden;
+        overflow-x: hidden;
         background: linear-gradient(to bottom, #87ceeb, #ffe4e1);
         font-family: Arial, sans-serif;
         display: flex;
         justify-content: center;
         align-items: center;
-        height: 100vh;
+        min-height: 100vh;
         padding: 20px;
         box-sizing: border-box;
     }
 
-    h1 {
-        font-size: 5rem;
-        color: #ffffff;
-        text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
-        z-index: 1;
+    .container {
         text-align: center;
-        margin: 0;
+        max-width: 750px;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.3);
+        padding: 35px;
+        border-radius: 20px;
+        box-sizing: border-box;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
     }
 
-    img {
+    h1 {
+        font-size: 2.5rem;
+        color: #ffffff;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        margin-top: 0;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.7;
+        color: #ffffff;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+
+    .time {
+        font-size: 1.6rem;
+        font-weight: bold;
+        margin-top: 30px;
+    }
+
+    a {
+        color: #ffffff;
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+    a:hover {
+        color: #ff69b4;
+    }
+
+    .cipher {
+        margin-top: 35px;
+    }
+
+    .cipher img {
         max-width: 100%;
+        max-height: 400px;
         height: auto;
         object-fit: contain;
     }
 
-    /* Tablet optimization */
     @media (max-width: 768px) {
-        h1 {
-            font-size: 3rem;
+        .container {
+            padding: 25px;
         }
 
-        img {
-            max-width: 90vw;
-            max-height: 80vh;
-        }
-    }
-
-    /* Mobile optimization */
-    @media (max-width: 480px) {
         h1 {
             font-size: 2rem;
         }
 
-        img {
-            max-width: 85vw;
-            max-height: 70vh;
+        p {
+            font-size: 1.1rem;
         }
+    }
 
+    @media (max-width: 480px) {
         body {
             padding: 10px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 1.7rem;
+        }
+
+        p {
+            font-size: 1rem;
         }
     }
 </style>
 </head>
+
 <body>
 
-<img src="love_uuu.png" alt="napis" />
+<div class="container">
 
+    <h1>Milá Maki ❤️</h1>
+
+    <p>
+        Jsme moc rádi, že se chceš přidat k nám do Scarabea.
+        Ovšem zadarmo to nebude.
+    </p>
+
+    <p>
+        Čeká tě pár menších zkoušek, abychom zjistili,
+        zda jsi hodna našeho úplně
+        <strong>nejlepšího</strong> oddílu.
+    </p>
+
+    <p class="time">
+        18:15
+        <br>
+        <a href="https://youtu.be/4nh7dyyOs9o?is=WQg93LdFq3dBOHB1"
+           target="_blank">
+            Doraž sem
+        </a>
+    </p>
+
+<div class="cipher">
+    <img src="cipher.svg" alt="Tajná šifra">
+</div>
+
+</div>
 
 </body>
 </html>
